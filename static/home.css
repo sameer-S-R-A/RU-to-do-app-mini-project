@@ -1,0 +1,137 @@
+.parent_box {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+}
+
+.tsk_box {
+    width: 90%;
+    max-width: 1020px;
+    margin: 0 auto 48px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 28px 32px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
+}
+
+.tsk_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.tsk_header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #222222;
+}
+
+.add_btn {
+    background-color: #3a6896;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.15s ease;
+}
+
+.add_btn:hover {
+    background-color: #2f567d;
+}
+
+.table_wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.text_data_col {
+    background-color: #3a6896;
+    color: #ffffff;
+    text-align: left;
+}
+
+.text_data_col th {
+    padding: 13px 16px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.text_data_row td {
+    padding: 14px 16px;
+    font-size: 14px;
+    color: #2d3436;
+    border-bottom: 1px solid #e9ecef;
+    vertical-align: middle;
+}
+
+.text_data_row:nth-child(even) {
+    background-color: #f4f6f9;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+.badge_yes {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.badge_no {
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+.action_cell {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.btn_edit,
+.btn_delete {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn_edit {
+    background-color: #f4c414;
+    color: #212529;
+}
+
+.btn_edit:hover {
+    background-color: #e0b20c;
+}
+
+.btn_delete {
+    background-color: #dc3545;
+    color: #ffffff;
+}
+
+.btn_delete:hover {
+    background-color: #c82333;
+}
+
+.No_task_text {
+    padding: 24px 16px;
+    text-align: center;
+    color: #6c757d;
+    background-color: #fafafc;
+}

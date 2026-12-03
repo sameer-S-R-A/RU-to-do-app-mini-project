@@ -1,0 +1,63 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To_do app</title>
+    <link rel="stylesheet" href="{% static 'navbar.css' %}?v=2">
+    <link rel="stylesheet" href="{% static 'home.css' %}?v=2">
+</head>
+<body>
+    <div class="parent_box">
+        {% include "navbar.html" %}
+
+        <main class="tsk_box">
+            <div class="tsk_header">
+                <h1>ALL Tasks</h1>
+                <a class="add_btn" href="{% url 'add_task' %}">+ Add New Task</a>
+            </div>
+
+            <div class="table_wrap">
+                <table>
+                    <thead>
+                        <tr class="text_data_col">
+                            <th>Title</th>
+                            <th>Description</th>
+                            <th>Done</th>
+                            <th>Created</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for data in data %}
+                        <tr class="text_data_row">
+                            <td>{{ data.title }}</td>
+                            <td>{{ data.description }}</td>
+                            <td>
+                                {% if data.done %}
+                                <span class="badge badge_yes">YES</span>
+                                {% else %}
+                                <span class="badge badge_no">NO</span>
+                                {% endif %}
+                            </td>
+                            <td>{{ data.created|date:"d M Y" }}</td>
+                            <td class="action_cell">
+                                <a class="btn_edit" href="{% url 'edit_task' data.id %}">Edit</a>
+                                <a class="btn_delete" href="{% url 'delete_task' data.id %}">Delete</a>
+                            </td>
+                        </tr>
+                        {% empty %}
+                        <tr class="parent_text_data">
+                            <td class="No_task_text" colspan="5">
+                                No Task Yet
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
