@@ -2,6 +2,10 @@
 
 A simple Django To-Do application for creating, viewing, editing, completing, and deleting tasks.
 
+## Screenshot
+
+![RU To-Do App Screenshot](screenshots/todo-app.jpg)
+
 ## Setup
 
 ```bash
